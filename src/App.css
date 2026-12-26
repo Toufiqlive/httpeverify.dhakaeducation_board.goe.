@@ -1,0 +1,301 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+.app {
+  /* min-height: 100vh; */
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+}
+
+/* HEADER */
+
+.header {
+  width: 100%;
+  min-height: 65px;
+  background: #159e50;
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px #ddd;
+  gap: 12px;
+}
+
+.logo {
+  width: 43px;
+  height: 43px;
+  object-fit: contain;
+  background: white;
+  border-radius: 50%;
+}
+
+.header-text {
+  flex: 1;
+  text-align: center;
+  color: white;
+  padding-right: 45px;
+}
+
+.header-text h3 {
+  font-size: 14px;
+  margin: 0 0 5px;
+  font-weight: bold;
+}
+
+.header-text p {
+  font-size: 10px;
+  margin: 0;
+}
+
+/* MAIN */
+
+.main {
+  flex: 1;
+  width: 100%;
+  padding: 45px 20px;
+}
+
+/* FIRST PAGE */
+
+.form-box {
+  width: 100%;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 12px;
+  border: 1px solid #eee;
+  background: white;
+}
+
+.form-heading {
+  background: #f1f1f1;
+  padding: 12px;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.form-box label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 12px 0 8px;
+}
+
+.form-box select,
+.form-box input {
+  display: block;
+  width: 100%;
+  height: 38px;
+  padding: 8px 10px;
+  font-size: 13px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: white;
+  color: #555;
+}
+/* .form-box select,
+.form-box input, */
+ input.inputbox {
+  /* display: block; */
+  width: 25%;
+  height: 38px;
+  padding: 8px 10px;
+  font-size: 13px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: white;
+  color: #555;
+}
+
+.captcha-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0 12px;
+  flex-wrap: wrap;
+}
+
+.captcha {
+  width: 150px;
+  height: 55px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.captcha {
+  width: 150px;
+  height: 55px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+}
+
+.captcha-image {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  display: block;
+}
+
+.refresh-btn {
+  background: #bd605a;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 11px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.refresh-btn:hover {
+  background: #a94c46;
+}
+
+.submit-btn {
+  display: block;
+  margin: 20px auto 10px;
+  padding: 12px 22px;
+  background: #65a96b;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #328b49;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* SECOND PAGE */
+
+.result-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 20px 10px;
+}
+
+.result-card {
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  padding: 5px;
+  box-shadow: 0 2px 12px #ddd;
+}
+
+.result-row {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  align-items: center;
+  min-height: 32px;
+  padding: 7px 10px;
+  font-size: 14px;
+  font-family:Arial;
+}
+
+.result-row:nth-child(odd) {
+  background: #f0f0f0;
+}
+
+.result-row:nth-child(even) {
+  background: #fff;
+}
+
+.result-row span {
+  color: #555;
+}
+
+.result-row strong {
+  color: #3f3e3e;
+  font-weight: 600;
+  /* overflow-wrap: anywhere; */
+}
+
+/* FOOTER */
+
+.footer {
+  width: 100%;
+  background: #ddd;
+  text-align: center;
+  padding: 12px 5px;
+  border-radius: 5px;
+  font-size: 10px;
+  color: #444;
+  margin-top: auto;
+}
+
+.footer p {
+  margin: 4px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  .app {
+    padding: 8px;
+  }
+
+  .header {
+    min-height: 55px;
+    gap: 7px;
+    padding: 6px;
+  }
+
+  .logo {
+    width: 38px;
+    height: 38px;
+  }
+
+  .header-text {
+    padding-right: 35px;
+  }
+
+  .header-text h3 {
+    font-size: 10px;
+  }
+
+  .header-text p {
+    font-size: 8px;
+  }
+
+  .main {
+    padding: 25px 5px;
+  }
+
+  .form-box {
+    margin: 10px auto;
+  }
+
+  .result-section {
+    padding: 15px 0;
+  }
+
+  .result-row {
+    font-size: 11px;
+    min-height: 30px;
+  }
+
+  .footer {
+    font-size: 9px;
+  }
+}
