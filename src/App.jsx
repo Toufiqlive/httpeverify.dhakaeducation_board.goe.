@@ -38,7 +38,7 @@ const student = {
   exam: "SSC",
   year: "2024",
   name: "MD. Toufiq Islam",
-  father: "MD. Abdul halim",
+  father: "MD. Abdul Halim",
   mother: "MST. Hera Begum",
   roll: "446227",
   group: "Humaneties",
