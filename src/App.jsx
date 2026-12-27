@@ -38,12 +38,12 @@ const student = {
   exam: "SSC",
   year: "2024",
   name: "MD. Toufiq Islam",
-  father: "MD. Alal Udding",
-  mother: "MST. Arifa",
-  roll: "119728",
+  father: "MD. Abdul halim",
+  mother: "MST. Hera Begum",
+  roll: "446227",
   group: "Humaneties",
   gpa: "4.94",
-  dob: "25-09-2007",
+  dob: "30-12-2007",
 };
 
 function App() {
